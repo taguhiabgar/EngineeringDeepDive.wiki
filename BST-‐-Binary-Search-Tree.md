@@ -66,6 +66,37 @@ The median value should be chosen as root.
 - multimap
 - multiset
 
+# Additional Literature
+
+## Books
+
+### Introduction to Algorithms - CLRS
+**Chapter 12. Binary Search Trees**
+
+12.1. What is a binary search tree?
+12.2. Querying a binary search tree
+12.3. Insertion and deletion
+12.4. Randomly built binary search trees
+
+### Cracking the Coding Interview - Gayle Laakmann
+**Chapter IX. Interview Questions - Data Structures**
+
+Chapter 4. Trees and Graphs
+- Types of Trees
+- Binary Tree Traversal
+- Binary Heaps (Min-Heaps and Max-Heaps)
+
+### Grokking Algorithms - Aditya Bhargava
+**Chapter 11. Where to Go Next**
+
+Trees
+
+## Courses
+
+### [designgurus.io] [Grokking Data Structures and Algorithms for Coding Interviews](https://www.designgurus.io/course/grokking-data-structures-for-coding-interviews)
+1. [Introduction to Tree](https://www.designgurus.io/course-play/grokking-data-structures-for-coding-interviews/doc/introduction-to-tree)
+2. [Binary Search Tree (BST)](https://www.designgurus.io/course-play/grokking-data-structures-for-coding-interviews/doc/binary-search-tree-bst)
+
 
 
 
