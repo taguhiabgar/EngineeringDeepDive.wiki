@@ -1,0 +1,73 @@
+# Binary search tree
+Binary search trees and hash tables act like sets. The values have no order.
+
+_**Exercise: Implement binary search tree mirroring, using queue.**_
+
+# Comparators
+A comparator must satisfy the following rules:
+1. `A` is not less than `A`
+2. `A < B` -> `B` is not less than `A`
+3. `A < B` and `B < C` -> `A < C`
+
+Comparator declaration in C++:
+```
+bool operator() (const T& left, const T& right);
+```
+
+There are 2 ways to implement comparators: `struct` and `global function`.
+
+Implementation with struct:
+```
+struct DeliveryComparator {
+    bool operator()(const T& x, const T& y) { ... }
+}
+```
+
+Implementation with global function:
+```
+bool compareDeliveries(const T& x, const T& y) { ... }
+```
+
+# Traversals
+Traversals:
+- **in_order**: results in an increasing sequence of values. In-order traversal is considered to be the natural order.
+    1. left
+    2. root
+    3. right
+- **pre_order**
+    1. root
+    2. left
+    3. right
+- **post_order**
+    1. left
+    2. right
+    3. root
+
+To find the next item in in-order traversal:
+```
+if right subtree exists:
+    move left
+    find the minimal value
+else:
+    go up in ancestors hierarchy, until the child is less than parent
+    (same as - while the child remains it's parent's right child)
+```
+
+That is the way how **STL** implements iterators of trees (example: [`std::set::iterator`](https://en.cppreference.com/w/cpp/container/set)).
+
+Finding the next element in the worst case is **O(N-1)**, but on average it's **2=O(1)** time.
+
+# Batch Construction
+The median value should be chosen as root.
+
+# STL containers implemented with BST
+- map
+- set
+- multimap
+- multiset
+
+
+
+
+
+
