@@ -87,3 +87,17 @@ Time complexity of the algorithm:
 - but also we increment number of values, necessary to calculate
 - so the time complexity is - O(log<sup>2</sup>N)
 
+# Literature
+
+[1] - Ներածական մակարդակի բացատրություններ, պարզ խնդիրների վրա։
+https://stackoverflow.blog/2022/01/31/the-complete-beginners-guide-to-dynamic-programming/
+
+[2] - Սա կարծես թե մի փոքր ավելի խորը բացատրություններ են։
+https://medium.com/@al.eks/the-ultimate-guide-to-dynamic-programming-65865ef7ec5b
+
+[3] - Ամենածավալուն ու մանրամասն գրվածը կարծես թե հենց Wikipedia-ում է։
+https://en.wikipedia.org/wiki/Dynamic_programming
+
+[4] - Սա էլ կոնկրետ Knapsack problem-ի, իր տարբերակների և լուծումների մասին է։ Երկար է, բայց լավ է շարադրված։
+https://en.wikipedia.org/wiki/Knapsack_problem
+
