@@ -1,34 +1,37 @@
 # Binary search tree
+
 Binary search trees and hash tables act like sets. The values have no order.
 
-_**Exercise: Implement binary search tree mirroring, using queue.**_
+_**Exercise: Implement binary search tree mirroring, using queue (non-iterative).**_
 
 # Comparators
+
 A comparator must satisfy the following rules:
 1. `A` is not less than `A`
-2. `A < B` -> `B` is not less than `A`
-3. `A < B` and `B < C` -> `A < C`
+2. If `A < B`, then `B` is not less than `A`
+3. If `A < B` and `B < C`, then `A < C`
 
 Comparator declaration in C++:
 ```
 bool operator() (const T& left, const T& right);
 ```
 
-There are 2 ways to implement comparators: `struct` and `global function`.
+There are **2 ways to implement comparators**: `struct` and `global function`.
 
-Implementation with struct:
+1. Implementation with **struct**:
 ```
 struct DeliveryComparator {
     bool operator()(const T& x, const T& y) { ... }
 }
 ```
 
-Implementation with global function:
+2. Implementation with **global function**:
 ```
 bool compareDeliveries(const T& x, const T& y) { ... }
 ```
 
 # Traversals
+
 Traversals:
 - **in_order**: results in an increasing sequence of values. In-order traversal is considered to be the natural order.
     1. left
@@ -43,7 +46,7 @@ Traversals:
     2. right
     3. root
 
-To find the next item in in-order traversal:
+To find the next item in **in-order traversal**:
 ```
 if right subtree exists:
     move left
